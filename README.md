@@ -1,5 +1,7 @@
 # Control de tira LED con ESP32 y FastLED
 
+> *ESP32 + FastLED demo for a WS2812B LED strip: lights up the first 20 LEDs in blue one by one and then turns them off in the same order. Documentation in Spanish.*
+
 Este proyecto utiliza un **ESP32** y la librería [FastLED](https://github.com/FastLED/FastLED) para controlar una tira LED **WS2812**.  
 En este caso, se encienden progresivamente los primeros 20 LEDs en color azul y luego se apagan, creando un efecto simple de iluminación secuencial.
 
